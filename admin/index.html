@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <style>
+    .admin-wrap { padding: 120px 0 80px; }
+    .admin-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.12); margin-bottom: 40px; }
+    .admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .admin-card { background: #121215; border: 1px solid rgba(255,255,255,0.12); padding: 28px; }
+    .admin-card h2 { font-family: 'Cormorant Garamond', serif; font-size: 28px; margin: 0 0 20px; }
+    .admin-form input, .admin-form select { width: 100%; padding: 11px 14px; margin-bottom: 12px; background: #09090B; border: 1px solid rgba(255,255,255,0.18); color: #FFF; font-size: 14px; }
+    .admin-list { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+    .admin-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; background: #09090B; border: 1px solid rgba(255,255,255,0.08); font-size: 13px; }
+    .btn-del { background: none; border: 1px solid #E11D48; color: #E11D48; padding: 4px 10px; cursor: pointer; font-size: 12px; }
+    @media (max-width: 900px) { .admin-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB • ADMIN</a>
+      <div class="nav-actions">
+        <a href="../chas-klassiki/index.html" class="nav-link-shop">Открыть «Час классики»</a>
+        <a href="../workshop/index.html" class="nav-link-shop">Открыть «Мастерскую»</a>
+        <button type="button" class="nav-btn nav-btn-outline" id="admin-logout">Выйти</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-wrap">
+    <div class="container">
+      <!-- Экран блокировки, если не вошли как admin -->
+      <div id="admin-guard" class="admin-card hidden" style="max-width:420px; margin:60px auto;">
+        <h2>Доступ ограничен</h2>
+        <p style="color:#A1A1AA; font-size:14px; margin-bottom:20px;">Введите данные администратора (по умолчанию: admin / admin).</p>
+        <form id="guard-form" class="admin-form">
+          <input type="text" id="guard-login" placeholder="Логин" required>
+          <input type="password" id="guard-pass" placeholder="Пароль" required>
+          <button type="submit" class="btn-submit">Войти в панель</button>
+        </form>
+      </div>
+
+      <!-- Рабочая зона админки -->
+      <div id="admin-panel" class="hidden">
+        <div class="admin-header">
+          <div>
+            <div style="font-size:11px; letter-spacing:0.2em; color:#71717A; margin-bottom:6px;">УПРАВЛЕНИЕ ЭКОСИСТЕМОЙ</div>
+            <h1 style="font-family:'Cormorant Garamond',serif; font-size:40px; margin:0;">Панель администратора</h1>
+          </div>
+          <div style="font-size:13px; color:#A1A1AA;">Изменения сразу отображаются на страницах сайта</div>
+        </div>
+
+        <div class="admin-grid">
+          <!-- Блок 1: Афиша Часа классики -->
+          <div class="admin-card">
+            <h2>Афиша «Час классики»</h2>
+            <form id="add-concert-form" class="admin-form">
+              <input type="text" id="c-title" placeholder="Название (напр. Час Чайковского)" required>
+              <input type="text" id="c-date" placeholder="Дата и зал (напр. Суббота, 20:00 • Зал 90 мест)" required>
+              <input type="text" id="c-tag" placeholder="Подзаголовок и состав (напр. Струнный квартет)" required>
+              <input type="text" id="c-desc" placeholder="Краткое описание программы" required>
+              <select id="c-cat">
+                <option value="mono">Монопрограммы</option>
+                <option value="hits">Шедевры и вальсы</option>
+              </select>
+              <input type="number" id="c-price" placeholder="Базовая цена билета, ₽ (напр. 1500)" required>
+              <button type="submit" class="btn-submit">Добавить концерт в афишу</button>
+            </form>
+            <div class="admin-list" id="admin-concerts-list"></div>
+          </div>
+
+          <!-- Блок 2: Товары Мастерской / Магазина -->
+          <div class="admin-card">
+            <h2>Витрина Мастерской и Магазина</h2>
+            <form id="add-product-form" class="admin-form">
+              <select id="p-tag">
+                <option value="ФУТЛЯРЫ И ЗАЩИТА">Футляры и защита</option>
+                <option value="АКСЕССУАРЫ">Аксессуары</option>
+                <option value="ВЫСТАВКА ИНСТРУМЕНТОВ">Выставка инструментов</option>
+                <option value="3D-ПЕЧАТЬ">Изделия 3D-студии</option>
+              </select>
+              <input type="text" id="p-title" placeholder="Название товара (напр. Смычок фернамбук)" required>
+              <input type="text" id="p-desc" placeholder="Краткое описание характеристик" required>
+              <input type="number" id="p-price" placeholder="Цена, ₽ (напр. 18000)" required>
+              <button type="submit" class="btn-submit">Добавить на витрину</button>
+            </form>
+            <div class="admin-list" id="admin-products-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

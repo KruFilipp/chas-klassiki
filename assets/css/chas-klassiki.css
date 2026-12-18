@@ -1,0 +1,194 @@
+body.theme-classic {
+  background-color: #0E1015;
+  color: #F2ECE1;
+}
+
+.classic-hero {
+  padding: 155px 0 95px;
+  border-bottom: 1px solid rgba(230, 207, 160, 0.16);
+}
+
+.classic-kicker {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  color: #E6CFA0;
+  margin-bottom: 20px;
+}
+
+.classic-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.08;
+  max-width: 840px;
+  margin: 0 0 24px;
+  color: #F5EFE4;
+}
+
+.classic-sub {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #A69F92;
+  max-width: 640px;
+  margin: 0 0 38px;
+}
+
+.btn-gold {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 1px solid #E6CFA0;
+  color: #E6CFA0;
+  background: transparent;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-gold:hover {
+  background-color: #E6CFA0;
+  color: #0E1015;
+}
+
+.classic-section {
+  padding: 90px 0;
+  border-bottom: 1px solid rgba(230, 207, 160, 0.12);
+}
+
+.classic-label {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: #E6CFA0;
+  margin-bottom: 40px;
+}
+
+.classic-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(230, 207, 160, 0.15);
+  border-left: 1px solid rgba(230, 207, 160, 0.15);
+}
+
+.classic-cell {
+  padding: 30px 24px;
+  border-right: 1px solid rgba(230, 207, 160, 0.15);
+  border-bottom: 1px solid rgba(230, 207, 160, 0.15);
+}
+
+.classic-num {
+  display: block;
+  font-size: 12px;
+  color: #E6CFA0;
+  margin-bottom: 14px;
+}
+
+.classic-cell h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  color: #F5EFE4;
+}
+
+.classic-cell p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #A69F92;
+  margin: 0;
+}
+
+/* Фильтры и афиша */
+.afisha-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 9px 18px;
+  background: transparent;
+  border: 1px solid rgba(230, 207, 160, 0.22);
+  color: #A69F92;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-btn.active, .filter-btn:hover {
+  border-color: #E6CFA0;
+  color: #E6CFA0;
+}
+
+.afisha-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.concert-row {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  align-items: center;
+  gap: 28px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(230, 207, 160, 0.15);
+}
+
+.concert-date {
+  font-size: 13px;
+  color: #E6CFA0;
+  line-height: 1.5;
+}
+
+.concert-tag {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #8C857B;
+  margin-bottom: 6px;
+}
+
+.concert-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: #F5EFE4;
+}
+
+.concert-info p {
+  font-size: 14px;
+  color: #A69F92;
+  margin: 0;
+}
+
+.concert-buy {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.concert-price {
+  font-size: 16px;
+  color: #E6CFA0;
+  white-space: nowrap;
+}
+
+/* Модалка бронирования билета */
+.ticket-select, .ticket-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  background: #0E1015;
+  border: 1px solid rgba(230, 207, 160, 0.25);
+  color: #F5EFE4;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .classic-title { font-size: 38px; }
+  .classic-grid-4 { grid-template-columns: 1fr; }
+  .concert-row { grid-template-columns: 1fr; gap: 16px; }
+}

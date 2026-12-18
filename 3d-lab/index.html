@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студия 3D-печати — Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/3d-lab.css">
+</head>
+<body class="theme-3d">
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="../production/index.html">Production</a>
+        <a href="../chas-klassiki/index.html">Час классики</a>
+        <a href="../school/index.html">Школа</a>
+        <a href="../workshop/index.html">Мастерская</a>
+        <a href="index.html" style="color:#E11D48;">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../shop/index.html" class="nav-link-shop">Магазин</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="lab3d-hero">
+      <div class="container">
+        <div class="lab3d-kicker">КРЮЧКОВ LAB • 3D PRINTING &amp; PROTOTYPING</div>
+        <h1 class="lab3d-title">Инженерная 3D-печать, прототипирование и кастомные детали</h1>
+        <p class="lab3d-sub">Изготовление функциональных деталей, креплений для видео- и аудиооборудования, аксессуаров для музыкальных инструментов и мелкосерийная печать под заказ в Москве.</p>
+        <a href="#calc" class="btn-red">Рассчитать заказ</a>
+      </div>
+    </section>
+
+    <section class="lab3d-section">
+      <div class="container">
+        <div class="lab3d-label">01 / ВОЗМОЖНОСТИ СТУДИИ</div>
+        <div class="lab3d-grid">
+          <div class="lab3d-card">
+            <span class="lab3d-num">01 / МУЗЫКА И СЦЕНА</span>
+            <h3>Кастомные аксессуары</h3>
+            <p>Держатели микрофонов на инструменты, органайзеры для смычков, подставки, сурдины и индивидуальные детали под конкретную модель.</p>
+          </div>
+          <div class="lab3d-card">
+            <span class="lab3d-num">02 / КИНО И ПРОДАКШН</span>
+            <h3>Риги и крепления</h3>
+            <p>Переходники, площадки, фиксаторы кабелей, бленды и нестандартные кронштейны для камер и студийного света.</p>
+          </div>
+          <div class="lab3d-card">
+            <span class="lab3d-num">03 / ИНЖЕНЕРИЯ</span>
+            <h3>Моделирование и серия</h3>
+            <p>3D-моделирование по чертежу или сломанному образцу. Печать прочными инженерными пластиками (PETG, ABS, Carbon, TPU).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab3d-section" id="calc">
+      <div class="container">
+        <div class="lab3d-label">02 / ЗАЯВКА НА 3D-ПЕЧАТЬ ИЛИ МОДЕЛИРОВАНИЕ</div>
+        <form class="lab3d-form" onsubmit="event.preventDefault(); alert('Заявка в 3D-студию отправлена! Инженер свяжется для расчёта.'); this.reset();">
+          <input type="text" placeholder="Ваше имя" required>
+          <input type="text" placeholder="Телефон или @telegram" required>
+          <input type="text" placeholder="Опишите деталь или приложите ссылку на STL" required>
+          <button type="submit" class="btn-red" style="background:#E11D48;">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Студия 3D-печати</div>
+      <div class="footer-links">
+        <a href="../index.html">На главную</a>
+        <a href="../shop/index.html">Магазин</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span>Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="../shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="../assets/js/core.js"></script>
+</body>
+</html>

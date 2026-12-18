@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Струнная мастерская и шоурум — Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/workshop.css">
+</head>
+<body class="theme-workshop">
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="../production/index.html">Production</a>
+        <a href="../chas-klassiki/index.html">Час классики</a>
+        <a href="../school/index.html">Школа</a>
+        <a href="index.html" style="color:#D98A4E;">Мастерская</a>
+        <a href="../3d-lab/index.html">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../shop/index.html" class="nav-link-shop">Магазин</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="ws-hero">
+      <div class="container">
+        <div class="ws-kicker">КРЮЧКОВ LAB • LUTHIER WORKSHOP &amp; SHOWROOM</div>
+        <h1 class="ws-title">Струнная мастерская: создание, реставрация и шоурум аксессуаров</h1>
+        <p class="ws-sub">Профессиональный ремонт и акустическая доводка скрипок, альтов и виолончелей в Москве. Выставка авторских инструментов, футляров и аксессуаров ручной работы.</p>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="#showroom" class="btn-amber">В шоурум</a>
+          <a href="#repair" class="btn-amber" style="border-color:rgba(217,138,78,0.4);">Записаться к мастеру</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ws-section">
+      <div class="container">
+        <div class="ws-label">01 / УСЛУГИ МАСТЕРСКОЙ</div>
+        <div class="ws-grid-3">
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">НАСТРОЙКА И ПРОФИЛАКТИКА</div>
+              <h3>Акустическая регулировка</h3>
+              <p>Подгонка подставки и душки, притирка колков, замена струн и чистка лака с сохранением родного покрытия.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">от 3 500 ₽</span>
+              <a href="#repair" class="btn-amber">Записаться</a>
+            </div>
+          </div>
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">РЕСТАВРАЦИЯ</div>
+              <h3>Ремонт корпуса и грифа</h3>
+              <p>Склейка трещин деки, правка грифа, восстановление угла шейки и реставрация исторических инструментов.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">по осмотру</span>
+              <a href="#repair" class="btn-amber">Оценка</a>
+            </div>
+          </div>
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">СМЫЧКОВЫЙ ЦЕХ</div>
+              <h3>Перетяжка и ремонт смычков</h3>
+              <p>Замена волоса (монгольский и сибирский конский волос), обмотка, правка трости и замена колодки.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">от 4 000 ₽</span>
+              <a href="#repair" class="btn-amber">Записаться</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ws-section" id="showroom">
+      <div class="container">
+        <div class="ws-label">02 / ШОУРУМ И МАГАЗИН АКСЕССУАРОВ</div>
+        <div class="ws-grid-3">
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">ФУТЛЯРЫ И ЗАЩИТА</div>
+              <h3>Карбоновый кейс для скрипки 4/4</h3>
+              <p>Облегчённый термоизолированный футляр (1.8 кг) со встроенным гигрометром и держателями на 2 смычка.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">24 500 ₽</span>
+              <button type="button" class="btn-amber" onclick="alert('Добавлено в корзину: Карбоновый кейс для скрипки 4/4')">В корзину</button>
+            </div>
+          </div>
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">АКСЕССУАРЫ</div>
+              <h3>Канифоль ручной варки «Lab Amber»</h3>
+              <p>Мягкое сцепление без лишней пыли. Подходит для сольного и камерного исполнения на скрипке и альте.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">2 200 ₽</span>
+              <button type="button" class="btn-amber" onclick="alert('Добавлено в корзину: Канифоль Lab Amber')">В корзину</button>
+            </div>
+          </div>
+          <div class="ws-card">
+            <div>
+              <div class="ws-tag">ВЫСТАВКА ИНСТРУМЕНТОВ</div>
+              <h3>Мастеровая скрипка (модель Страдивари)</h3>
+              <p>Выдержанный резонансный клён и ель, ручной масляный лак. Доступна для прослушивания в шоуруме в Москве.</p>
+            </div>
+            <div class="ws-card-footer">
+              <span class="ws-price">145 000 ₽</span>
+              <a href="#repair" class="btn-amber">Прослушать</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ws-section" id="repair">
+      <div class="container">
+        <div class="ws-label">03 / ЗАПИСЬ НА ОСМОТР ИЛИ ВИЗИТ В ШОУРУМ</div>
+        <form class="ws-form" onsubmit="event.preventDefault(); alert('Заявка в мастерскую принята! Мастер свяжется с вами.'); this.reset();">
+          <input type="text" placeholder="Ваше имя" required>
+          <input type="text" placeholder="Телефон или @telegram" required>
+          <input type="text" placeholder="Инструмент и задача (ремонт, осмотр, покупка)" required>
+          <button type="submit" class="btn-amber">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Струнная мастерская и шоурум</div>
+      <div class="footer-links">
+        <a href="../index.html">На главную</a>
+        <a href="../shop/index.html">Общий магазин</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span>Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="../shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="../assets/js/core.js"></script>
+</body>
+</html>
+

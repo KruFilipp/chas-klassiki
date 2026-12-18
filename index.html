@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Крючков Lab — Лаборатория музыки, продакшна и технологий</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/core.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+  <!-- Выезжающий верхний бар при прокрутке -->
+  <header class="sticky-navbar" id="sticky-navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="production/index.html">Production</a>
+        <a href="chas-klassiki/index.html">Час классики</a>
+        <a href="school/index.html">Школа</a>
+        <a href="workshop/index.html">Мастерская</a>
+        <a href="3d-lab/index.html">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="shop/index.html" class="nav-link-shop">Магазин</a>
+        <a href="admin/index.html" id="admin-link" class="nav-link-admin hidden">Админка</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+        <button type="button" class="nav-btn nav-btn-outline" id="auth-btn">Войти</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Первый экран: 5 вертикальных интерактивных столбцов -->
+  <main>
+    <section class="hero-accordion">
+      <div class="hero-brand-badge">КРЮЧКОВ LAB • МОСКВА</div>
+
+      <a href="production/index.html" class="panel" data-theme="production">
+        <div class="panel-bg"></div>
+        <div class="panel-content">
+          <span class="panel-num">01</span>
+          <h2 class="panel-title">Production и аренда</h2>
+          <p class="panel-desc">Многокамерные съёмки концертов, трансляции, подкасты и аренда студийного оборудования.</p>
+          <span class="panel-cta">Открыть раздел →</span>
+        </div>
+      </a>
+
+      <a href="chas-klassiki/index.html" class="panel" data-theme="classic">
+        <div class="panel-bg"></div>
+        <div class="panel-content">
+          <span class="panel-num">02</span>
+          <h2 class="panel-title">Час классики</h2>
+          <p class="panel-desc">Шедевры мировой классики за 60 минут без антракта в камерных залах Москвы.</p>
+          <span class="panel-cta">Смотреть афишу →</span>
+        </div>
+      </a>
+
+      <a href="school/index.html" class="panel" data-theme="school">
+        <div class="panel-bg"></div>
+        <div class="panel-content">
+          <span class="panel-num">03</span>
+          <h2 class="panel-title">Онлайн-школа</h2>
+          <p class="panel-desc">Индивидуальное обучение игре на скрипке, виолончели, фортепиано и вокалу.</p>
+          <span class="panel-cta">Выбрать направление →</span>
+        </div>
+      </a>
+
+      <a href="workshop/index.html" class="panel" data-theme="workshop">
+        <div class="panel-bg"></div>
+        <div class="panel-content">
+          <span class="panel-num">04</span>
+          <h2 class="panel-title">Струнная мастерская</h2>
+          <p class="panel-desc">Создание, реставрация и ремонт струнных инструментов. Шоурум кейсов и аксессуаров.</p>
+          <span class="panel-cta">В мастерскую →</span>
+        </div>
+      </a>
+
+      <a href="3d-lab/index.html" class="panel" data-theme="3d">
+        <div class="panel-bg"></div>
+        <div class="panel-content">
+          <span class="panel-num">05</span>
+          <h2 class="panel-title">Студия 3D-печати</h2>
+          <p class="panel-desc">Инженерное прототипирование, кастомные детали и аксессуары для музыкантов и съёмок.</p>
+          <span class="panel-cta">Заказать печать →</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Второй экран: О лаборатории -->
+    <section class="about-lab" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-label">О ЛАБОРАТОРИИ</div>
+          <div class="about-body">
+            <h1 class="about-heading">Объединяем живую музыку, кинопродакшн, ремесло и инженерные технологии.</h1>
+            <p class="about-text">«Крючков Lab» — московская производственная и творческая экосистема. Мы снимаем концерты и подкасты, проводим часовые вечера классической музыки, обучаем игре на инструментах, реставрируем скрипки и печатаем кастомные инженерные решения на 3D-принтерах.</p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-num">05</span>
+                <span class="stat-desc">независимых направлений под одним брендом</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">60 мин</span>
+                <span class="stat-desc">эталонный формат камерных концертов</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">Москва</span>
+                <span class="stat-desc">собственная база, залы и мастерская</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Москва</div>
+      <div class="footer-links">
+        <a href="shop/index.html">Магазин</a>
+        <a href="chas-klassiki/index.html">Час классики</a>
+        <a href="production/index.html">Production</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно Входа / Регистрации -->
+  <div class="modal-backdrop hidden" id="auth-modal">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="auth-close">×</button>
+      <div class="modal-tabs">
+        <button type="button" class="tab-btn active" data-tab="login">Вход</button>
+        <button type="button" class="tab-btn" data-tab="register">Регистрация</button>
+      </div>
+      <form id="auth-form">
+        <input type="text" id="auth-login" placeholder="Логин или Email (для теста: admin)" required>
+        <input type="password" id="auth-pass" placeholder="Пароль (для теста: admin)" required>
+        <button type="submit" class="btn-submit">Продолжить</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Боковая панель Корзины -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span>Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

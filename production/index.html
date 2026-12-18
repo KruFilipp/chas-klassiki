@@ -1,0 +1,145 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production и аренда — Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/production.css">
+</head>
+<body>
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="index.html" style="color:#FFFFFF;">Production</a>
+        <a href="../chas-klassiki/index.html">Час классики</a>
+        <a href="../school/index.html">Школа</a>
+        <a href="../workshop/index.html">Мастерская</a>
+        <a href="../3d-lab/index.html">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../shop/index.html" class="nav-link-shop">Магазин</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="prod-hero">
+      <div class="container">
+        <div class="prod-kicker">КРЮЧКОВ LAB • PRODUCTION &amp; RENTAL • МОСКВА</div>
+        <h1 class="prod-title">Видеопродакшн, многокамерные трансляции и подкасты под ключ</h1>
+        <p class="prod-sub">Профессиональная съёмка камерных и симфонических концертов, прямые эфиры с резервированием канала связи, запись подкастов и аренда техники.</p>
+        <a href="#order" class="btn-mono">Обсудить задачу</a>
+      </div>
+    </section>
+
+    <section class="prod-section">
+      <div class="container">
+        <div class="section-label">01 / НАПРАВЛЕНИЯ СТУДИИ</div>
+        <div class="services-grid">
+          <div class="service-item">
+            <span class="service-num">01</span>
+            <h3>Съёмка концертов</h3>
+            <p>Многокамерная 4K-запись выступлений с многоканальным мастерингом чистого акустического звука.</p>
+          </div>
+          <div class="service-item">
+            <span class="service-num">02</span>
+            <h3>Прямые эфиры</h3>
+            <p>Онлайн-трансляции мероприятий с титрами, графикой и отказоустойчивым бондингом связи.</p>
+          </div>
+          <div class="service-item">
+            <span class="service-num">03</span>
+            <h3>Подкасты и интервью</h3>
+            <p>Выездная или студийная запись диалогов с постановкой киношного света и петличными системами.</p>
+          </div>
+          <div class="service-item">
+            <span class="service-num">04</span>
+            <h3>Аренда техники</h3>
+            <p>Камеры, видеопульты, радиосистемы и студийные микрофоны с инженером или под самостоятельную работу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prod-section">
+      <div class="container">
+        <div class="section-label">02 / АРЕНДА ОБОРУДОВАНИЯ (СМЕНА 12 ЧАСОВ)</div>
+        <div class="rental-list">
+          <div class="rental-row">
+            <div class="rental-info">
+              <h4>Комплект для записи подкаста</h4>
+              <span>2 камеры 4K, 2 радиопетлички, рекордер, два источника постоянного света</span>
+            </div>
+            <div class="rental-action">
+              <span class="rental-price">12 000 ₽</span>
+              <a href="#order" class="btn-mono">Забронировать</a>
+            </div>
+          </div>
+          <div class="rental-row">
+            <div class="rental-info">
+              <h4>Передвижная ПТС для трансляции</h4>
+              <span>3 камеры, видеомикшер, система бондинга интернета, коммутация</span>
+            </div>
+            <div class="rental-action">
+              <span class="rental-price">25 000 ₽</span>
+              <a href="#order" class="btn-mono">Забронировать</a>
+            </div>
+          </div>
+          <div class="rental-row">
+            <div class="rental-info">
+              <h4>Аудиокомплект для камерного концерта</h4>
+              <span>Стереопара конденсаторных микрофонов, стойки, многоканальный рекордер</span>
+            </div>
+            <div class="rental-action">
+              <span class="rental-price">10 000 ₽</span>
+              <a href="#order" class="btn-mono">Забронировать</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prod-section" id="order">
+      <div class="container">
+        <div class="section-label">03 / ОСТАВИТЬ ЗАЯВКУ НА СЪЁМКУ ИЛИ АРЕНДУ</div>
+        <form class="order-form" onsubmit="event.preventDefault(); alert('Заявка принята! Мы свяжемся с вами в ближайшее время.'); this.reset();">
+          <input type="text" placeholder="Ваше имя" required>
+          <input type="text" placeholder="Телефон или @telegram" required>
+          <input type="text" placeholder="Задача (съёмка, трансляция, аренда)" required>
+          <button type="submit" class="btn-submit" style="width:auto; padding:0 28px;">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Production &amp; Rental</div>
+      <div class="footer-links">
+        <a href="../index.html">На главную</a>
+        <a href="../shop/index.html">Магазин</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span>Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="../shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="../assets/js/core.js"></script>
+</body>
+</html>

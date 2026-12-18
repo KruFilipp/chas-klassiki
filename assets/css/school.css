@@ -1,0 +1,158 @@
+body.theme-school {
+  background-color: #F4F1EA;
+  color: #141416;
+}
+
+body.theme-school .sticky-navbar {
+  background: rgba(244, 241, 234, 0.92);
+  border-bottom: 1px solid rgba(20, 20, 22, 0.1);
+}
+
+body.theme-school .brand-logo,
+body.theme-school .nav-btn {
+  color: #141416;
+}
+
+body.theme-school .nav-links a,
+body.theme-school .nav-link-shop {
+  color: #52525B;
+}
+
+body.theme-school .nav-links a:hover {
+  color: #141416;
+}
+
+.school-hero {
+  padding: 155px 0 90px;
+  border-bottom: 1px solid rgba(20, 20, 22, 0.12);
+}
+
+.school-kicker {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  color: #786851;
+  margin-bottom: 20px;
+}
+
+.school-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.08;
+  max-width: 820px;
+  margin: 0 0 24px;
+  color: #141416;
+}
+
+.school-sub {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #52525B;
+  max-width: 620px;
+  margin: 0 0 36px;
+}
+
+.btn-dark {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 1px solid #141416;
+  background: #141416;
+  color: #F4F1EA;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-dark:hover {
+  background: transparent;
+  color: #141416;
+}
+
+.school-section {
+  padding: 90px 0;
+  border-bottom: 1px solid rgba(20, 20, 22, 0.1);
+}
+
+.school-label {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: #786851;
+  margin-bottom: 40px;
+}
+
+.disciplines-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(20, 20, 22, 0.14);
+  border-left: 1px solid rgba(20, 20, 22, 0.14);
+}
+
+.disc-card {
+  padding: 32px 24px;
+  border-right: 1px solid rgba(20, 20, 22, 0.14);
+  border-bottom: 1px solid rgba(20, 20, 22, 0.14);
+  transition: background-color 0.3s ease;
+}
+
+.disc-card:hover {
+  background-color: #EAE5DA;
+}
+
+.disc-num {
+  display: block;
+  font-size: 12px;
+  color: #786851;
+  margin-bottom: 16px;
+}
+
+.disc-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.disc-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #52525B;
+  margin: 0 0 20px;
+}
+
+.disc-price {
+  font-size: 14px;
+  font-weight: 500;
+  color: #141416;
+}
+
+.school-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 14px;
+}
+
+.school-form input, .school-form select {
+  padding: 14px 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(20, 20, 22, 0.2);
+  color: #141416;
+  font-size: 14px;
+}
+
+body.theme-school .lab-footer {
+  border-top: 1px solid rgba(20, 20, 22, 0.12);
+  color: #52525B;
+}
+
+body.theme-school .footer-links a {
+  color: #141416;
+}
+
+@media (max-width: 900px) {
+  .school-title { font-size: 38px; }
+  .disciplines-grid { grid-template-columns: 1fr; }
+  .school-form { grid-template-columns: 1fr; }
+}

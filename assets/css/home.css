@@ -1,0 +1,196 @@
+.hero-accordion {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #09090B;
+}
+
+.hero-brand-badge {
+  position: absolute;
+  top: 28px;
+  left: 32px;
+  z-index: 10;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  color: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+}
+
+.panel {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 28px;
+  text-decoration: none;
+  color: #A1A1AA;
+  background-color: #0B0B0D;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: flex 0.65s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.45s ease, color 0.45s ease;
+}
+
+.panel:last-child {
+  border-right: none;
+}
+
+.panel-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.14;
+  filter: grayscale(100%);
+  transition: opacity 0.6s ease, transform 0.8s ease, filter 0.6s ease;
+  z-index: 0;
+}
+
+.panel-content {
+  position: relative;
+  z-index: 2;
+}
+
+.panel-num {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  margin-bottom: 14px;
+  opacity: 0.6;
+  transition: color 0.4s ease, opacity 0.4s ease;
+}
+
+.panel-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+  color: #F4F4F5;
+  transition: color 0.4s ease, transform 0.4s ease;
+}
+
+.panel-desc {
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 340px;
+  margin: 0;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.4s ease 0.1s, max-height 0.5s ease, margin-top 0.4s ease;
+}
+
+.panel-cta {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.4s ease 0.15s, max-height 0.5s ease, margin-top 0.4s ease;
+}
+
+/* Раскрытие столбца при наведении */
+.panel:hover,
+.panel.active {
+  flex: 2.8;
+}
+
+.panel:hover .panel-bg,
+.panel.active .panel-bg {
+  opacity: 0.35;
+  filter: grayscale(30%);
+  transform: scale(1.04);
+}
+
+.panel:hover .panel-desc,
+.panel.active .panel-desc {
+  opacity: 0.9;
+  max-height: 100px;
+  margin-top: 14px;
+}
+
+.panel:hover .panel-cta,
+.panel.active .panel-cta {
+  opacity: 1;
+  max-height: 40px;
+  margin-top: 22px;
+}
+
+/* Цветовые темы при наведении на каждую из 5 панелей */
+.panel[data-theme="production"]:hover,
+.panel[data-theme="production"].active {
+  background-color: #E4E4E7;
+  color: #18181B;
+}
+.panel[data-theme="production"]:hover .panel-title,
+.panel[data-theme="production"].active .panel-title {
+  color: #09090B;
+}
+
+.panel[data-theme="classic"]:hover,
+.panel[data-theme="classic"].active {
+  background-color: #0E1015;
+  color: #D8C39E;
+}
+.panel[data-theme="classic"]:hover .panel-title,
+.panel[data-theme="classic"]:hover .panel-num,
+.panel[data-theme="classic"].active .panel-title {
+  color: #E6CFA0;
+}
+
+.panel[data-theme="school"]:hover,
+.panel[data-theme="school"].active {
+  background-color: #F4F1EA;
+  color: #3F3F46;
+}
+.panel[data-theme="school"]:hover .panel-title,
+.panel[data-theme="school"].active .panel-title {
+  color: #141416;
+}
+
+.panel[data-theme="workshop"]:hover,
+.panel[data-theme="workshop"].active {
+  background-color: #140F0D;
+  color: #E7D5C5;
+}
+.panel[data-theme="workshop"]:hover .panel-title,
+.panel[data-theme="workshop"]:hover .panel-num,
+.panel[data-theme="workshop"].active .panel-title {
+  color: #D98A4E;
+}
+
+.panel[data-theme="3d"]:hover,
+.panel[data-theme="3d"].active {
+  background-color: #0A0A0C;
+  color: #E4E4E7;
+}
+.panel[data-theme="3d"]:hover .panel-num,
+.panel[data-theme="3d"]:hover .panel-cta,
+.panel[data-theme="3d"].active .panel-num {
+  color: #E11D48;
+}
+.panel[data-theme="3d"]:hover .panel-title,
+.panel[data-theme="3d"].active .panel-title {
+  color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .hero-accordion {
+    flex-direction: column;
+  }
+  .panel {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px;
+  }
+  .panel-title {
+    font-size: 22px;
+  }
+}

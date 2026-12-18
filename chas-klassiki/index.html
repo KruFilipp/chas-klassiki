@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Час классики — Проект Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/chas-klassiki.css">
+</head>
+<body class="theme-classic">
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="../production/index.html">Production</a>
+        <a href="index.html" style="color:#E6CFA0;">Час классики</a>
+        <a href="../school/index.html">Школа</a>
+        <a href="../workshop/index.html">Мастерская</a>
+        <a href="../3d-lab/index.html">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../shop/index.html" class="nav-link-shop">Магазин</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="classic-hero">
+      <div class="container">
+        <div class="classic-kicker">ПРОЕКТ КРЮЧКОВ LAB • МОСКВА</div>
+        <h1 class="classic-title">Час классики: шедевры мировой музыки за 60 минут без антракта</h1>
+        <p class="classic-sub">Камерные концерты в уютных залах Москвы. Живое исполнение выпускников Московской консерватории и увлекательные истории о создании музыки перед каждым произведением.</p>
+        <a href="#afisha" class="btn-gold">Выбрать концерт</a>
+      </div>
+    </section>
+
+    <section class="classic-section">
+      <div class="container">
+        <div class="classic-label">01 / ФОРМАТ И КАК ПРОХОДИТ ВЕЧЕР</div>
+        <div class="classic-grid-4">
+          <div class="classic-cell">
+            <span class="classic-num">01 • 60 МИНУТ</span>
+            <h3>Без усталости</h3>
+            <p>Концентрированная программа из узнаваемых шедевров в 20:00 после работы или днём в выходной.</p>
+          </div>
+          <div class="classic-cell">
+            <span class="classic-num">02 • ЖИВОЕ СЛОВО</span>
+            <h3>Концерт-история</h3>
+            <p>Перед каждым номером ведущий за 1–2 минуты рассказывает контекст и тайны создания музыки.</p>
+          </div>
+          <div class="classic-cell">
+            <span class="classic-num">03 • МАСТЕРСТВО</span>
+            <h3>Выпускники МГК</h3>
+            <p>Выступают лауреаты конкурсов и выпускники Московской консерватории — живой звук без пафоса.</p>
+          </div>
+          <div class="classic-cell">
+            <span class="classic-num">04 • КАМЕРНОСТЬ</span>
+            <h3>Залы 50–250 мест</h3>
+            <p>Небольшие атмосферные площадки Москвы с естественной акустикой и близостью к исполнителям.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="classic-section" id="afisha">
+      <div class="container">
+        <div class="classic-label">02 / БЛИЖАЙШАЯ АФИША В МОСКВЕ</div>
+        <div class="afisha-filters">
+          <button type="button" class="filter-btn active" data-filter="all">Все концерты</button>
+          <button type="button" class="filter-btn" data-filter="mono">Монопрограммы</button>
+          <button type="button" class="filter-btn" data-filter="hits">Шедевры и вальсы</button>
+        </div>
+
+        <div class="afisha-list">
+          <article class="concert-row" data-cat="mono">
+            <div class="concert-date">Пятница, 20:00<br>Камерный зал (100 мест)</div>
+            <div class="concert-info">
+              <div class="concert-tag">Проект «Час классики» • Струнный квартет</div>
+              <h3>Час Вивальди: Времена года</h3>
+              <p>Главные барочные хиты Антонио Вивальди при камерном освещении с живым рассказом ведущего.</p>
+            </div>
+            <div class="concert-buy">
+              <span class="concert-price">от 1 400 ₽</span>
+              <button type="button" class="btn-gold open-ticket-btn" data-title="Час Вивальди: Времена года" data-base="1400">Билеты</button>
+            </div>
+          </article>
+
+          <article class="concert-row" data-cat="mono">
+            <div class="concert-date">Суббота, 17:00<br>Малый особняк (70 мест)</div>
+            <div class="concert-info">
+              <div class="concert-tag">Проект «Час классики» • Скрипка, виолончель и клавир</div>
+              <h3>Час Баха при свечах</h3>
+              <p>Золотые сочинения Иоганна Себастьяна Баха: Ария, Бранденбургские мотивы и знаменитые прелюдии.</p>
+            </div>
+            <div class="concert-buy">
+              <span class="concert-price">от 1 200 ₽</span>
+              <button type="button" class="btn-gold open-ticket-btn" data-title="Час Баха при свечах" data-base="1200">Билеты</button>
+            </div>
+          </article>
+
+          <article class="concert-row" data-cat="mono">
+            <div class="concert-date">Воскресенье, 15:00<br>Камерный салон (60 мест)</div>
+            <div class="concert-info">
+              <div class="concert-tag">Проект «Час классики» • Сольный рояль</div>
+              <h3>Час Рахманинова и Шопена</h3>
+              <p>Лирика и экспрессия романтического фортепиано за 60 минут без антракта.</p>
+            </div>
+            <div class="concert-buy">
+              <span class="concert-price">от 1 200 ₽</span>
+              <button type="button" class="btn-gold open-ticket-btn" data-title="Час Рахманинова и Шопена" data-base="1200">Билеты</button>
+            </div>
+          </article>
+
+          <article class="concert-row" data-cat="hits">
+            <div class="concert-date">Четверг, 20:30<br>Концертный зал (180 мест)</div>
+            <div class="concert-info">
+              <div class="concert-tag">Проект «Час классики» • Камерный ансамбль</div>
+              <h3>Час шедевров: от Моцарта до Чайковского</h3>
+              <p>8 самых узнаваемых мелодий мировой классики за один вечер для перезагрузки после рабочего дня.</p>
+            </div>
+            <div class="concert-buy">
+              <span class="concert-price">от 1 500 ₽</span>
+              <button type="button" class="btn-gold open-ticket-btn" data-title="Час шедевров: от Моцарта до Чайковского" data-base="1500">Билеты</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Проект «Час классики»</div>
+      <div class="footer-links">
+        <a href="../index.html">На главную</a>
+        <a href="../shop/index.html">Магазин</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно выбора билета -->
+  <div class="modal-backdrop hidden" id="ticket-modal">
+    <div class="modal-box" style="background:#13161D; border-color:rgba(230,207,160,0.3);">
+      <button type="button" class="modal-close" id="ticket-close">×</button>
+      <div class="classic-kicker" style="margin-bottom:8px;">БРОНИРОВАНИЕ БИЛЕТА</div>
+      <h3 id="ticket-concert-name" style="font-family:'Cormorant Garamond',serif; font-size:26px; margin:0 0 18px; color:#F5EFE4;">Концерт</h3>
+      <form id="ticket-form">
+        <select id="ticket-zone" class="ticket-select">
+          <option value="0">Амфитеатр (базовая цена)</option>
+          <option value="400">Центр зала (+400 ₽)</option>
+          <option value="800">Партер, 1–3 ряды (+800 ₽)</option>
+        </select>
+        <input type="number" id="ticket-qty" class="ticket-input" min="1" max="10" value="1" placeholder="Количество билетов">
+        <input type="text" class="ticket-input" placeholder="Ваше имя" required>
+        <input type="text" class="ticket-input" placeholder="Телефон или @telegram" required>
+        <div style="margin-bottom:16px; font-size:15px; color:#E6CFA0;">Итого: <strong id="ticket-total">1 400 ₽</strong></div>
+        <button type="submit" class="btn-gold" style="width:100%;">Забронировать</button>
+      </form>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span>Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="../shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="../assets/js/core.js"></script>
+  <script src="../assets/js/chas-klassiki.js"></script>
+</body>
+</html>

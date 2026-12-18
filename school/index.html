@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Онлайн-школа классической музыки — Крючков Lab</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/school.css">
+</head>
+<body class="theme-school">
+
+  <header class="sticky-navbar visible">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo">КРЮЧКОВ LAB</a>
+      <nav class="nav-links">
+        <a href="../production/index.html">Production</a>
+        <a href="../chas-klassiki/index.html">Час классики</a>
+        <a href="index.html" style="color:#141416; font-weight:500;">Школа</a>
+        <a href="../workshop/index.html">Мастерская</a>
+        <a href="../3d-lab/index.html">3D-печать</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../shop/index.html" class="nav-link-shop">Магазин</a>
+        <button type="button" class="nav-btn" id="cart-open-btn">Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="school-hero">
+      <div class="container">
+        <div class="school-kicker">КРЮЧКОВ LAB • ОНЛАЙН-ШКОЛА КЛАССИЧЕСКОЙ МУЗЫКИ</div>
+        <h1 class="school-title">Индивидуальные онлайн-уроки с выпускниками Московской консерватории</h1>
+        <p class="school-sub">Обучение игре на скрипке, виолончели, фортепиано и постановка академического вокала для взрослых и детей из любой точки мира. Без зубрёжки и страха перед инструментом.</p>
+        <a href="#trial" class="btn-dark">Записаться на пробный урок</a>
+      </div>
+    </section>
+
+    <section class="school-section">
+      <div class="container">
+        <div class="school-label">01 / ЧЕТЫРЕ КЛАССИЧЕСКИХ КЛАССА</div>
+        <div class="disciplines-grid">
+          <div class="disc-card">
+            <span class="disc-num">КЛАСС 01</span>
+            <h3>Скрипка</h3>
+            <p>Постановка рук, чистота интонации, работа со смычком и разбор любимых произведений с нуля или для продолжения.</p>
+            <div class="disc-price">от 2 500 ₽ / урок</div>
+          </div>
+          <div class="disc-card">
+            <span class="disc-num">КЛАСС 02</span>
+            <h3>Виолончель</h3>
+            <p>Глубокий звук, свобода корпуса, техника левой руки и камерное ансамблевое мышление.</p>
+            <div class="disc-price">от 2 500 ₽ / урок</div>
+          </div>
+          <div class="disc-card">
+            <span class="disc-num">КЛАСС 03</span>
+            <h3>Фортепиано</h3>
+            <p>Чтение с листа, педализация, беглость пальцев и исполнение классики от Баха до Рахманинова.</p>
+            <div class="disc-price">от 2 200 ₽ / урок</div>
+          </div>
+          <div class="disc-card">
+            <span class="disc-num">КЛАСС 04</span>
+            <h3>Вокал</h3>
+            <p>Опора дыхания, расширение диапазона, снятие зажимов и работа над классическим репертуаром.</p>
+            <div class="disc-price">от 2 500 ₽ / урок</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="school-section" id="trial">
+      <div class="container">
+        <div class="school-label">02 / ЗАПИСЬ НА ВВОДНОЕ ЗАНЯТИЕ (45 МИНУТ)</div>
+        <form class="school-form" onsubmit="event.preventDefault(); alert('Заявка на пробный урок принята! Педагог свяжется с вами.'); this.reset();">
+          <input type="text" placeholder="Ваше имя" required>
+          <select required>
+            <option value="">Выберите направление</option>
+            <option value="violin">Скрипка</option>
+            <option value="cello">Виолончель</option>
+            <option value="piano">Фортепиано</option>
+            <option value="vocal">Вокал</option>
+          </select>
+          <input type="text" placeholder="Телефон или @telegram" required>
+          <button type="submit" class="btn-dark">Записаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Крючков Lab • Онлайн-школа музыки</div>
+      <div class="footer-links">
+        <a href="../index.html">На главную</a>
+        <a href="../shop/index.html">Магазин</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span style="color:#FFFFFF;">Корзина</span>
+      <button type="button" class="modal-close" id="cart-close">×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty">В корзине пока пусто.</p>
+      <a href="../shop/index.html" class="btn-submit" style="display:block; text-align:center; text-decoration:none; margin-top:20px;">Перейти в магазин</a>
+    </div>
+  </aside>
+
+  <script src="../assets/js/core.js"></script>
+</body>
+</html>
